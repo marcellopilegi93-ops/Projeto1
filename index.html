@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="estilos/css.css">
+  <link rel="icon" href="imagens/Logo.png">
+  <script src="scripts/js.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+
+      <a href="index.html" class="logo-link">
+        <div class="logo-header"> <!-- Fazer essa logo ficar no topo -->
+          <img src="imagens/header-logopng.png" alt="Logo">
+        </div>
+      </a>
+
+      <nav class="menu-lateral">
+        <div class="btn-expandir"> 
+          <img src="imagens/menu-hamburguer.png" alt="Botao lista">
+        </div>
+
+        <ul>
+          <li class="item-menu">
+            <a href="paginas/aneis.html">
+              <span class="icon"><img src="imagens/Placeholder.png" alt="Anéis" id="icon-circle"></span>
+              <span class="txt-link">Anéis</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="paginas/brincos.html">
+              <span class="icon"><img src="imagens/Placeholder.png" alt="Brincos" id="icon-circle"></span>
+              <span class="txt-link">Brincos</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="paginas/colares.html">
+              <span class="icon"><img src="imagens/Placeholder.png" alt="Colares" id="icon-circle"></span>
+              <span class="txt-link">Colares</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="paginas/pulseiras.html">
+              <span class="icon"><img src="imagens/Placeholder.png" alt="Pulseiras" id="icon-circle"></span>
+              <span class="txt-link">Pulseiras</span>
+            </a>
+          </li>
+          <li class="item-menu"> <!-- Mostrar este item na parte inferior do menu -->
+            <a href="paginas/compras.html" id="compras-inferior">
+              <span class="icon"><img src="imagens/menulateral-carrinhocompras.png" alt="Compras"></span>
+              <span class="txt-link">Compras</span>
+            </a>
+          </li>
+          <li class="item-menu"> <!-- Mostrar este item na parte inferior do menu -->
+            <a href="paginas/contato.html" id="contato-inferior">
+              <span class="icon"><img src="imagens/menulateral-contato.png" alt="Contato"></span>
+              <span class="txt-link">Contato</span>
+            </a>
+          </li>
+          <li class="item-menu" id="linkinstagram-inferior"> <!-- Mostrar este item na parte inferior do menu -->
+            <a href="https://www.instagram.com/chellopratas" target="_blank" >
+              <span class="icon"><img src="imagens/menulateral-instagram.png" alt="Contato" id="icon-instagram" ></span> 
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <!-- SLIDER -->
+      <div class="slider">
+        <div class="slides">
+          <input type="radio" name="radio-btn" id="radio1">
+          <input type="radio" name="radio-btn" id="radio2">
+          <input type="radio" name="radio-btn" id="radio3">
+          <input type="radio" name="radio-btn" id="radio4">
+
+          <div class="slide first"><img src="imagens/Logo.png" alt="Imagem 1"></div>
+          <div class="slide"><img src="imagens/Logo.png" alt="Imagem 2"></div>
+          <div class="slide"><img src="imagens/Logo.png" alt="Imagem 3"></div>
+          <div class="slide"><img src="imagens/Logo.png" alt="Imagem 4"></div>
+
+          <div class="navigation-auto">
+            <div class="auto-btn1"></div>
+            <div class="auto-btn2"></div>
+            <div class="auto-btn3"></div>
+            <div class="auto-btn4"></div>
+          </div>
+        </div>
+
+        <div class="manual-navigation">
+          <label for="radio1" class="manual-btn"></label>
+          <label for="radio2" class="manual-btn"></label>
+          <label for="radio3" class="manual-btn"></label>
+          <label for="radio4" class="manual-btn"></label>
+        </div>
+      </div>
+      <!-- FIM DO SLIDER -->
+
+
+      <!-- CATEGORIAS COM BOTÃO DE NAVEGAÇÃO -->
+      <div class="categorias">
+        <h3>Categorias</h3>
+      
+        <div class="botao-categorias">
+          <div class="item active">
+            <div class="categoria">
+              <a href="paginas/aneis.html">
+                <img src="imagens/categoria-anel.png" alt="Anéis"> 
+                <h4>Anéis</h4>
+              </a>
+            </div>
+          </div>
+      
+          <div class="item">
+            <div class="categoria">
+              <a href="paginas/brincos.html">
+                <img src="imagens/categoria-brinco.png" alt="Brincos">
+                <h4>Brincos</h4>
+              </a> 
+            </div>
+          </div>
+      
+          <div class="item">
+            <div class="categoria">
+              <a href="paginas/colares.html">
+                <img src="imagens/categoria-colar.png" alt="Colares">
+                <h4>Colares</h4>
+              </a>
+            </div>
+          </div>
+      
+          <div class="item">
+            <div class="categoria">
+              <a href="paginas/pulseiras.html">
+                <img src="imagens/categoria-pulseira.png" alt="Pulseiras">
+                <h4>Pulseiras</h4>
+              </a>
+            </div>
+          </div>
+        </div>
+      
+        <button id="prevButton"><img src="imagens/seta-esquerda.png" alt="Anterior"></button>
+        <button id="nextButton"><img src="imagens/seta-direita.png" alt="Próximo"></button>
+      </div>      
+      <!-- FIM CATEGORIAS COM BOTÃO -->
+
+
+
+      <div class="sugestoes">
+        <h3>Sugestões / Popular</h3>
+        <div class="produtos-populares">
+
+          <div class="produto">
+            <div class="img-container">
+              <img src="imagens/categoria-anel.png" alt="Produto 1" class="main-img">
+              <img src="imagens/sugestões-mostra-anel" alt="Produto 1 hover" class="hover-img">
+            </div>
+            <h4>Anel Coração Vazado</h4>
+            <p class="preco">R$ 59,90</p>
+
+            <!-- Descrição do anel -->
+            <p class="descricao-produto-curta">
+              Um toque elegante para o dia a dia.
+            </p>
+
+            <p class="descricao-produto">
+              Anel em prata 925 com design de coração vazado, perfeito para uso diário.
+            </p>
+
+            <video src="imagens/sugestões-video1.mp4" controls class="descricao-produto
+            " ></video>
+
+            <a href="#" class="btn-comprar" data-video-src="imagens/sugestões-video1.mp4">Ver mais</a>
+          </div>
+
+          <div class="produto">
+            <div class="img-container">
+              <img src="imagens/categoria-brinco.png" alt="Produto 2" class="main-img">
+              <img src="imagens/sugestões-mostra-brinco.webp" alt="Produto 2 hover" class="hover-img">
+            </div>
+            <h4>Brinco Ponto de Luz</h4>
+            <p class="preco">R$ 39,90</p>
+
+            <!-- Descrição do brinco -->
+            <p class="descricao-produto-curta">
+              Um toque elegante para o dia a dia2.
+            </p>
+
+            <p class="descricao-produto">
+              Brinci em prata 925 com design de coração vazado, perfeito para uso diário.
+              Brinco
+              Brinco
+              Brinco
+            </p>
+            <a href="#" class="btn-comprar" data-video-src="imagens/sugestões-video1.mp4">Ver mais</a>
+          </div>
+
+          <div class="produto">
+            <div class="img-container">
+              <img src="imagens/categoria-colar.png" alt="Produto 3" class="main-img">
+              <img src="imagens/sugestões-mostra-colar.jpg" alt="Produto 3 hover" class="hover-img">
+            </div>
+            <h4>Colar Choker</h4>
+            <p class="preco">R$ 79,90</p>
+
+            <!-- Descrição do colar -->
+            <p class="descricao-produto-curta">
+              Um toque elegante para o dia a dia3.
+            </p>
+
+            <p class="descricao-produto">
+              Anel em prata 925 com design de coração vazado, perfeito para uso diário.
+            </p>
+            <a href="#" class="btn-comprar" data-video-src="imagens/sugestões-video1.mp4">Ver mais</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <h3>Seja notificado de nossos lançamentos e promoções!</h3>
+      <form action="#" method="post">
+        <input type="text" placeholder="Digite seu nome" required>
+        <input type="email" placeholder="Digite seu e-mail" required>
+        <button type="submit">Quero Assinar</button>
+      </form>
+      Trabalho ifsp
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="div-modal-produto">
+    <div class="conteudo-modal-produto">
+        <p id="p-fechar-produto"><span>&times;</span></p>
+        <img id="img-modal-produto" alt="">
+        <h3 id="titulo-modal-produto"></h3>
+        <p id="preco-modal-produto"></p>
+        <p id="descricao-modal-produto"></p>
+        <video id="video-modal-produto" controls></video>
+        <p id="descricao-modal"></p>
+    </div>
+  </div>
+
+
+
+
+
+</body>
+</html>

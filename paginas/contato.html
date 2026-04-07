@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato</title>
+  <link rel="stylesheet" href="../estilos/css.css">
+  <link rel="icon" href="imagens/Logo.png">
+  <script src="../scripts/js.js" defer></script>
+</head>
+<body>
+    <!-- HEADER -->
+
+  <header>
+    <div class="container">
+
+      <a href="../index.html" class="logo-link">
+        <div class="logo-header"> <!-- Fazer essa logo ficar no topo -->
+          <img src="../imagens/header-logopng.png" alt="Logo">
+        </div>
+      </a>
+
+      <nav class="menu-lateral">
+        <div class="btn-expandir"> 
+          <img src="../imagens/menu-hamburguer.png" alt="Botao lista">
+        </div>
+
+        <ul>
+          <li class="item-menu">
+            <a href="../paginas/aneis.html">
+              <span class="icon"><img src="../imagens/Placeholder.png" alt="Anéis" id="icon-circle"></span>
+              <span class="txt-link">Anéis</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="../paginas/brincos.html">
+              <span class="icon"><img src="../imagens/Placeholder.png" alt="Brincos" id="icon-circle"></span>
+              <span class="txt-link">Brincos</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="../paginas/colares.html">
+              <span class="icon"><img src="../imagens/Placeholder.png" alt="Colares" id="icon-circle"></span>
+              <span class="txt-link">Colares</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="../paginas/pulseiras.html">
+              <span class="icon"><img src="../imagens/Placeholder.png" alt="Pulseiras" id="icon-circle"></span>
+              <span class="txt-link">Pulseiras</span>
+            </a>
+          </li>
+          <li class="item-menu"> <!-- Mostrar este item na parte inferior do menu -->
+            <a href="../paginas/compras.html" id="compras-inferior">
+              <span class="icon"><img src="../imagens/menulateral-carrinhocompras.png" alt="Compras"></span>
+              <span class="txt-link">Compras</span>
+            </a>
+          </li>
+          <li class="item-menu"> <!-- Mostrar este item na parte inferior do menu -->
+            <a href="../paginas/contato.html" id="contato-inferior">
+              <span class="icon"><img src="../imagens/menulateral-contato.png" alt="Contato"></span>
+              <span class="txt-link">Contato</span>
+            </a>
+          </li>
+          <li class="item-menu" id="linkinstagram-inferior"> <!-- Mostrar este item na parte inferior do menu -->
+            <a href="https://www.instagram.com/chellopratas" target="_blank" >
+              <span class="icon"><img src="../imagens/menulateral-instagram.png" alt="Contato" id="icon-instagram" ></span> 
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="contato">
+      <div class="sobre">
+        <h1>Sobre nós</h1>
+        <p>Deseja saber mais detalhes? Abaixo apresenta informações de contato</p>
+        <ul>
+          <li>Email: chellopratas@gmail.com</li>
+          <li>Telefone: (99)99999-9999</li>
+          <li>Endereço: Av. Salgado Filho, 3501 - Centro, Guarulhos - SP,07115-000</li>
+        </ul>
+      </div>
+
+      <div class="contato-container">
+
+        <!-- coluna esquerda: formulário -->
+        <div class="contato-form">
+          <h1>Contato</h1>
+          <form action="#" method="get">
+            <label class="bloco">
+              <span>Nome:</span>
+              <input type="text" name="contato-nome" id="contato-nome" size="50" maxlength="200" placeholder="(Campo obrigatório)" required>
+            </label>
+            <label class="bloco">
+              <span>E-mail:</span>
+              <input type="email" name="contato-email" id="contato-email" size="50" maxlength="50" placeholder="(Campo obrigatório)" required>
+            </label>
+            <label class="bloco">
+              <span>Telefone:</span>
+              <input type="tel" name="contato-telefone" id="contato-telefone" size="50" maxlength="50">
+            </label>
+            <label class="bloco">
+              <span>Assunto:</span>
+              <input type="text" name="contato-assunto" id="contato-assunto" size="50" maxlength="50">
+            </label>
+            <label class="bloco">
+              <span>Mensagem:</span>
+              <textarea name="contato-mensagem" id="contato-mensagem" cols="50" rows="5" placeholder="(Campo obrigatório)" required></textarea>
+            </label>
+
+            <input type="submit" value="Enviar" id="contato-enviar">
+          </form>
+        </div>
+
+        <!-- Coluna direita: mapa -->
+        <div class="contato-mapa">
+          <h1>Localização</h1>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.7378470978115!2d-46.65229672370971!3d-23.5800633624192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c79e2e4a6f%3A0x8f770a0e6f3d9c7!2sPaulista!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+
+
+  </main>
+
+    </body>
+    </html>
+

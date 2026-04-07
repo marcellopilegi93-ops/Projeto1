@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Compras</title>
+  <link rel="stylesheet" href="../estilos/css.css">
+  <link rel="icon" href="../imagens/Logo.png">
+  <script src="../scripts/js.js" defer></script>
+  <script src="../scripts/compras.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <a href="../index.html" class="logo-link">
+        <div class="logo-header">
+          <img src="../imagens/header-logopng.png" alt="Logo">
+        </div>
+      </a>
+
+      <nav class="menu-lateral">
+        <div class="btn-expandir"> 
+          <img src="../imagens/menu-hamburguer.png" alt="Botao lista">
+        </div>
+
+        <ul>
+          <li class="item-menu">
+            <a href="../paginas/aneis.html">
+              <span class="icon"><img src="../imagens/Placeholder.png" alt="Anéis" id="icon-circle"></span>
+              <span class="txt-link">Anéis</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="../paginas/brincos.html">
+              <span class="icon"><img src="../imagens/Placeholder.png" alt="Brincos" id="icon-circle"></span>
+              <span class="txt-link">Brincos</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="../paginas/colares.html">
+              <span class="icon"><img src="../imagens/Placeholder.png" alt="Colares" id="icon-circle"></span>
+              <span class="txt-link">Colares</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="../paginas/pulseiras.html">
+              <span class="icon"><img src="../imagens/Placeholder.png" alt="Pulseiras" id="icon-circle"></span>
+              <span class="txt-link">Pulseiras</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="../paginas/compras.html" id="compras-inferior">
+              <span class="icon"><img src="../imagens/menulateral-carrinhocompras.png" alt="Compras"></span>
+              <span class="txt-link">Compras</span>
+            </a>
+          </li>
+          <li class="item-menu">
+            <a href="../paginas/contato.html" id="contato-inferior">
+              <span class="icon"><img src="../imagens/menulateral-contato.png" alt="Contato"></span>
+              <span class="txt-link">Contato</span>
+            </a>
+          </li>
+          <li class="item-menu" id="linkinstagram-inferior">
+            <a href="https://www.instagram.com/chellopratas" target="_blank" >
+              <span class="icon"><img src="../imagens/menulateral-instagram.png" alt="Contato" id="icon-instagram" ></span> 
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <div class="container compras-main">
+
+      <section class="topo-compras">
+        <h2>Loja - Compras</h2>
+        <p>Escolha seus produtos e adicione ao carrinho.</p>
+      </section>
+
+      <!-- Filtros simples e busca -->
+      <section class="filtros">
+        <input id="busca-produtos" type="search" placeholder="Buscar produto..." />
+        <div class="filtros-cats">
+          <button class="filtro-btn" data-cat="todos">Todos</button>
+          <button class="filtro-btn" data-cat="aneis">Anéis</button>
+          <button class="filtro-btn" data-cat="brincos">Brincos</button>
+          <button class="filtro-btn" data-cat="colares">Colares</button>
+          <button class="filtro-btn" data-cat="pulseiras">Pulseiras</button>
+        </div>
+      </section>
+
+      <!-- Grade de produtos -->
+      <section class="grade-produtos" id="grade-produtos">
+        <article class="card-produto" data-id="p1" data-cat="aneis">
+          <div class="card-img">
+            <img src="../imagens/categoria-anel.png" alt="Anel Exemplo">
+          </div>
+          <h3 class="titulo-prod">Anel Coração</h3>
+          <p class="descricao-curta">Prata 925, acabamento polido.</p>
+          <p class="preco-prod">59.90</p>
+          <div class="card-actions">
+            <button class="btn-add-carrinho" data-id="p1" data-nome="Anel Coração" data-preco="59.90">
+              Adicionar ao carrinho
+            </button>
+
+          </div>
+        </article>
+
+        <article class="card-produto" data-id="p2" data-cat="brincos">
+          <div class="card-img">
+            <img src="../imagens/categoria-brinco.png" alt="Brinco Exemplo">
+          </div>
+          <h3 class="titulo-prod">Brinco Ponto de Luz</h3>
+          <p class="descricao-curta">Design clássico e atemporal.</p>
+          <p class="preco-prod">39.90</p>
+          <div class="card-actions">
+            <button class="btn-add-carrinho" data-id="p2" data-nome="Brinco Ponto de Luz" data-preco="39.90">
+              Adicionar ao carrinho
+            </button>
+
+          </div>
+        </article>
+
+        <article class="card-produto" data-id="p3" data-cat="colares">
+          <div class="card-img">
+            <img src="../imagens/categoria-colar.png" alt="Colar Exemplo">
+          </div>
+          <h3 class="titulo-prod">Colar Choker</h3>
+          <p class="descricao-curta">Delicado, perfeito para camadas.</p>
+          <p class="preco-prod">79.90</p>
+          <div class="card-actions">
+            <button class="btn-add-carrinho" data-id="p3" data-nome="Colar Choker" data-preco="79.90">
+              Adicionar ao carrinho
+            </button>
+
+          </div>
+        </article>
+
+        <article class="card-produto" data-id="p4" data-cat="pulseiras">
+          <div class="card-img">
+            <img src="../imagens/categoria-pulseira.png" alt="Pulseira Exemplo">
+          </div>
+          <h3 class="titulo-prod">Pulseira Malha</h3>
+          <p class="descricao-curta">Feita à mão, ajuste confortável.</p>
+          <p class="preco-prod">49.90</p>
+          <div class="card-actions">
+            <button class="btn-add-carrinho" data-id="p4" data-nome="Pulseira Malha" data-preco="49.90">
+              Adicionar ao carrinho
+            </button>
+
+          </div>
+        </article>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- CARRINHO FLUTANTE (canto inferior direito) -->
+  <div id="carrinho-flutuante" class="carrinho-fechado" aria-hidden="true">
+    <button id="bt-abre-carrinho" class="bt-carrinho-icone" aria-label="Abrir carrinho">
+      🛒 <span id="contador-itens">0</span>
+    </button>
+
+    <div id="painel-carrinho" class="painel-carrinho" role="dialog" aria-label="Carrinho de compras">
+      <header class="painel-topo">
+        <h3>Seu carrinho</h3>
+        <button id="bt-fecha-carrinho" aria-label="Fechar carrinho">✕</button>
+      </header>
+
+      <div id="lista-itens" class="lista-itens">
+        <!-- itens adicionados dinamicamente -->
+      </div>
+
+      <footer class="painel-rodape">
+        <div class="rodape-total">
+          <span>Total:</span>
+          <strong id="valor-total">R$ 0,00</strong>
+        </div>
+        <div class="rodape-acoes">
+          <button id="bt-esvaziar" class="btn-acao">Esvaziar</button>
+          <button id="bt-finalizar" class="btn-acao btn-destaque">Finalizar compra</button>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <section class="metodos-pagamento">
+    <h2>Métodos de Pagamento</h2>
+    <table>
+        <caption>Opções de Pagamento</caption>
+        <tr>
+            <th>Método</th>
+            <th>Detalhes</th>
+        </tr>
+
+        <tr>
+            <th>Cartão de Crédito</th>
+            <td>
+                Número: <input type="text" size="16" maxlength="16" placeholder="0000 0000 0000 0000" name="cartao-numero">
+
+                Código: <input type="password" size="3" maxlength="3" placeholder="CVC" name="cartao-cvc"> 
+
+                <input type="radio" name="bandeira" value="visa"> <img src="../imagens/compras-visa.png" alt="Visa" id="visa">
+                <input type="radio" name="bandeira" value="master"> <img src="../imagens/compras-mastercard.png" alt="MasterCard" id="mastercard">
+                <input type="radio" name="bandeira" value="elo"> <img src="../imagens/compras-elo.png" alt="Elo" id="elo">
+                <input type="radio" name="bandeira" value="diners"> <img src="../imagens/compras-dinersclub.png" alt="Diners Club" id="dinersclub">
+
+            </td>
+        </tr>
+
+        <tr>
+            <th>Pix</th>
+            <td>
+                Chave Pix: <input type="text" size="40" placeholder="Digite sua chave Pix para conferência" name="chave-pix">
+                <small>Pagamento confirmado na hora.</small>
+            </td>
+        </tr>
+
+        <tr>
+            <th>Boleto</th>
+            <td>
+                <small>O boleto será gerado após finalizar o pedido.</small>
+            </td>
+        </tr>
+    </table>
+  </section>
+
+
+
+</body>
+</html>
